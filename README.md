@@ -1,4 +1,19 @@
-# Cat Hero 보스 보상 기록 · 정산
+# Cat Hero — OCR Data Collection & Settlement
+
+> **Applied AI · Data Collection** · 2026.10 이후 기록 · 개인 100%
+
+## Project at a glance
+
+| 항목 | 내용 |
+|---|---|
+| 목표 | 스크린샷 보상 카드와 수량 인식, 사용자 검수, 데이터 수집 및 정산 |
+| 결과 / 구현 범위 | 33개 템플릿 · 웹형/Windows형 구현. OCR 정확도 수치 미확인. |
+| 기술 | Python · EasyOCR · OpenCV.js · Tesseract.js · Supabase |
+| 참여 | 2026.10 이후 기록 · 개인 100% (본인 확인 기준; AI 도구 활용과 구분) |
+
+[포트폴리오 아카이브](https://ryemso.github.io/Portpolio/#archive)
+
+---
 
 스크린샷에서 보상 카드를 찾고 U01~U33 템플릿에 연결한 뒤, 사용자가 보상/수량을 확인해 정산하는 프로그램입니다. **Windows 설치형**과 **GitHub Pages 웹형**을 제공합니다.
 
